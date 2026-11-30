@@ -1,10 +1,9 @@
 import { placeholderColors, placeholderTile } from '@/lib/placeholder'
 
 export const galeriaCategorias = [
-  'Talleres',
-  'Laboratorios',
-  'Capacitaciones',
   'Eventos Gremiales',
+  'Talleres y Capacitaciones',
+  'Laboratorios',
 ]
 
 const items = [
@@ -25,6 +24,7 @@ const items = [
 
 export const galeria = items.map((item, index) => ({
   ...item,
+  categoriaFiltro: ['Talleres', 'Capacitaciones'].includes(item.categoria) ? 'Talleres y Capacitaciones' : item.categoria,
   imagen: placeholderTile('', index),
   esEjemplo: true,
   colorTexto: `#${placeholderColors(index).fg}`,

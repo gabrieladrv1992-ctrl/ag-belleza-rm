@@ -15,14 +15,14 @@ export default function GaleriaPage() {
   const returnFocusRef = useRef(null)
 
   const items = useMemo(
-    () => (categoria === TODAS ? galeria : galeria.filter((item) => item.categoria === categoria)),
+    () => (categoria === TODAS ? galeria : galeria.filter((item) => item.categoriaFiltro === categoria)),
     [categoria]
   )
 
   return (
     <>
       <PageHeader
-        eyebrow="Galería"
+        eyebrow="Actividades"
         title="Talleres, laboratorios y actividades del gremio"
         description="Un registro de las capacitaciones, visitas a laboratorios y encuentros que hemos realizado junto a nuestros socios y socias."
       />

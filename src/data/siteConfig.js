@@ -6,7 +6,7 @@ export const navLinks = [
   { label: 'Inicio', to: '/' },
   { label: 'Quiénes Somos', to: '/quienes-somos' },
   { label: 'Directorio', to: '/directorio' },
-  { label: 'Galería', to: '/galeria' },
+  { label: 'Actividades', to: '/galeria' },
   { label: 'Talleres', to: '/talleres' },
   { label: 'Blog', to: '/blog' },
   { label: 'Contacto', to: '/contacto' },

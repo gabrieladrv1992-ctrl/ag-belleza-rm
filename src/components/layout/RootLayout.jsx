@@ -18,7 +18,7 @@ export default function RootLayout() {
       '/': ['Inicio', 'Asociación gremial de profesionales de la belleza de la Región Metropolitana de Chile.'],
       '/quienes-somos': ['Quiénes somos', 'Conoce la misión, visión y objetivos de AG Belleza RM.'],
       '/directorio': ['Directorio', 'Conoce a las personas integrantes de la directiva de AG Belleza RM.'],
-      '/galeria': ['Galería', 'Galería de actividades y encuentros de AG Belleza RM.'],
+      '/galeria': ['Actividades', 'Actividades y encuentros de AG Belleza RM.'],
       '/talleres': ['Talleres', 'Información sobre próximos talleres y capacitaciones del gremio.'],
       '/blog': ['Blog', 'Noticias y artículos para profesionales de la belleza.'],
       '/contacto': ['Contacto', 'Escribe a AG Belleza RM para consultar cómo asociarte y conocer sus actividades.'],
