@@ -9,7 +9,7 @@ export default function ContactoPage() {
       <PageHeader
         eyebrow="Contacto"
         title="Estamos para ayudarte"
-        description="Escríbenos al correo de la web o prepara un mensaje con el formulario."
+        description="Escríbenos por correo o WhatsApp, o prepara un mensaje con el formulario."
       />
 
       <section className="mx-auto max-w-5xl px-6 py-16 grid gap-8 md:grid-cols-[1fr_1.4fr]">

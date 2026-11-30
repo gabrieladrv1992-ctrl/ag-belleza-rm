@@ -15,7 +15,7 @@ export const navLinks = [
 export const contactInfo = {
   direccion: '',
   telefono: '',
-  whatsapp: '',
+  whatsapp: '+56964942825',
   email: 'asociacion.gremial.probelleza.rm@gmail.com',
   horario: '',
   redes: {
