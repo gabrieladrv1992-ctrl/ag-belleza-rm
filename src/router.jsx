@@ -1,4 +1,4 @@
-import { createBrowserRouter } from 'react-router-dom'
+import { createBrowserRouter, Navigate } from 'react-router-dom'
 import RootLayout from '@/components/layout/RootLayout'
 import HomePage from '@/pages/HomePage'
 import QuienesSomosPage from '@/pages/QuienesSomosPage'
@@ -22,6 +22,7 @@ export const router = createBrowserRouter([
       { path: 'galeria', element: <GaleriaPage /> },
       { path: 'talleres', element: <TalleresPage /> },
       { path: 'blog', element: <BlogPage /> },
+      { path: 'blog/tendencias-beauty-2026', element: <Navigate to="/blog/tendencias-belleza-enero-2027" replace /> },
       { path: 'blog/:slug', element: <BlogPostPage /> },
       { path: 'contacto', element: <ContactoPage /> },
       { path: '*', element: <NotFoundPage /> },

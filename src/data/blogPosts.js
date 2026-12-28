@@ -1,7 +1,28 @@
+import Tendencias2027 from '@/components/blog/Tendencias2027'
+import flequillo from '@/assets/blog/flequillo-verano.webp'
 import Honorarios2027 from '@/components/blog/Honorarios2027'
 import { placeholderTile } from '@/lib/placeholder'
 
 const posts = [
+  {
+    id: 8,
+    slug: 'tendencias-belleza-enero-2027',
+    titulo: 'Belleza para enero de 2027: piel satinada y flequillos que se adaptan al verano',
+    resumen: 'Cómo adaptar el maquillaje satinado y el flequillo a la rutina de cada clienta durante el verano en Santiago.',
+    imagen: flequillo,
+    Contenido: Tendencias2027,
+    tituloFuentes: 'Fuentes consultadas',
+    fuentes: [
+      { titulo: 'Marie Claire · Previsiones de maquillaje para 2027', url: 'https://www.marieclaire.com/beauty/makeup/2027-makeup-trends/' },
+      { titulo: 'Vogue · Belleza en las pasarelas de París, primavera y verano de 2027', url: 'https://www.vogue.com/article/paris-ss27-beauty-trend-report' },
+      { titulo: 'Academia Estadounidense de Dermatología · Cuidados básicos de la piel', url: 'https://www.aad.org/public/everyday-care/skin-care-basics/care/skin-care-budget' },
+    ],
+    nota: 'Preparado el 28 de diciembre de 2026. Las sugerencias para la atención en el salón son propuestas editoriales.',
+    categoria: 'Tendencias',
+    autor: 'Equipo editorial',
+    fecha: '2026-12-28',
+    tiempoLectura: 2,
+  },
   {
     id: 7,
     slug: 'boletas-de-honorarios-2027',
@@ -42,24 +63,9 @@ const posts = [
     fecha: '2026-11-13',
     tiempoLectura: 4,
   },
-  {
-    id: 4,
-    slug: 'tendencias-beauty-2026',
-    titulo: 'Tendencias Beauty 2026: minimalismo, skinimalism y color natural',
-    resumen: 'Un repaso de las tendencias que marcarán el año en maquillaje, peluquería y cuidado de la piel.',
-    contenido: [
-      'El 2026 consolida el "skinimalism" como filosofía central: rutinas de piel simplificadas y maquillajes que privilegian la luminosidad natural por sobre la cobertura total.',
-      'En peluquería, los tonos champagne, caramelo y castaño cálido dominan las salas de coloración, mientras que los cortes texturizados de bajo mantenimiento ganan terreno.',
-      'Invitamos a nuestros socios a los próximos talleres temáticos para actualizar sus técnicas conforme a estas tendencias.',
-    ],
-    categoria: 'Tendencias',
-    autor: 'Comisión de Formación',
-    fecha: '2026-06-15',
-    tiempoLectura: 5,
-  },
 ]
 
 export const blogPosts = posts.map((post) => ({
   ...post,
-  imagen: placeholderTile(post.categoria, post.id - 1, '900x600'),
+  imagen: post.imagen ?? placeholderTile(post.categoria, post.id - 1, '900x600'),
 }))
