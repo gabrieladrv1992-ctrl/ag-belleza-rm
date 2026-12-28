@@ -2,6 +2,7 @@ import Tendencias2027 from '@/components/blog/Tendencias2027'
 import flequillo from '@/assets/blog/flequillo-verano.webp'
 import Honorarios2027 from '@/components/blog/Honorarios2027'
 import portadaHonorarios from '@/assets/blog/honorarios-2027.webp'
+import portadaSanitaria from '@/assets/blog/requisitos-sanitarios.webp'
 import { placeholderTile } from '@/lib/placeholder'
 
 const posts = [
@@ -46,6 +47,7 @@ const posts = [
   {
     id: 1,
     slug: 'nuevas-normativas-sanitarias-2026',
+    imagen: portadaSanitaria,
     titulo: 'Requisitos sanitarios para institutos de belleza y cosmetología en Chile',
     resumen: 'Una guía inicial con fuentes oficiales sobre institutos de belleza, cosmetología y procedimientos estéticos.',
     contenido: [
