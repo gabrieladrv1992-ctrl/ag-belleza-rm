@@ -18,6 +18,8 @@ export default function BlogPostPage() {
 
   if (!post) return <Navigate to="/blog" replace />
 
+  const Wrapper = post.Contenido ? 'div' : FadeInWhenVisible
+
   return (
     <article className="mx-auto max-w-3xl px-6 py-16">
       <Link
@@ -28,7 +30,7 @@ export default function BlogPostPage() {
         Volver al blog
       </Link>
 
-      <FadeInWhenVisible>
+      <Wrapper>
         <Badge className="mt-6 bg-champagne-100 text-charcoal-700 hover:bg-champagne-100">
           {post.categoria}
         </Badge>
@@ -51,14 +53,16 @@ export default function BlogPostPage() {
           </span>
         </div>
 
-        <img
-          src={post.imagen}
-          alt={post.titulo}
-          className="mt-8 aspect-video w-full rounded-2xl object-cover"
-        />
+        {!post.Contenido && (
+          <img
+            src={post.imagen}
+            alt={post.titulo}
+            className="mt-8 aspect-video w-full rounded-2xl object-cover"
+          />
+        )}
 
         <div className="mt-8 space-y-5 text-charcoal-600 leading-relaxed">
-          {post.contenido.map((parrafo, index) => (
+          {post.Contenido ? <post.Contenido /> : post.contenido.map((parrafo, index) => (
             <p key={index}>{parrafo}</p>
           ))}
         </div>
@@ -70,7 +74,8 @@ export default function BlogPostPage() {
             </ul>
           </section>
         )}
-      </FadeInWhenVisible>
+        {post.nota && <p className="mt-5 text-sm text-charcoal-400">{post.nota}</p>}
+      </Wrapper>
     </article>
   )
 }
