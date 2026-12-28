@@ -2,7 +2,7 @@
 
 ## Estado
 
-Esta versión es una vista previa con contenidos pendientes de aprobación. El aviso visible y la etiqueta `noindex` deben mantenerse hasta validar las noticias, los socios, las actividades y las imágenes con la asociación. No basta con desplegarla para considerarla lista para lanzamiento institucional.
+El sitio está publicado sin aviso de revisión. Se conserva la etiqueta `noindex` hasta validar las noticias, los socios, las actividades y las imágenes con la asociación.
 
 El área de socios no está registrada en el router ni incluida en la aplicación pública. Sus archivos se conservan como referencia para el desarrollo futuro, sin autenticación real ni datos privados.
 
@@ -23,7 +23,7 @@ El formulario valida los campos y prepara un enlace `mailto:`. Requiere una apli
 - La variable de sistema `VERCEL=1` selecciona la raíz `/` en Vite.
 - `vercel.json` reescribe las rutas de la SPA a `index.html`.
 
-No se necesitan credenciales ni variables de aplicación para esta vista previa.
+No se necesitan credenciales ni variables de aplicación para compilar el sitio.
 
 ## GitHub Pages
 
@@ -36,4 +36,4 @@ Fuera de Vercel se conserva la base `/ag-belleza-rm/`. El workflow existente pub
 - Confirmar que `/socios/login` y `/socios/dashboard` no muestran el sistema de demostración.
 - Probar preparación del correo y envío manual al nuevo Gmail.
 - Si se implementa envío automático, comprobar recepción real antes de mostrar confirmación de envío.
-- Solo tras la aprobación del contenido, retirar el aviso de vista previa y `noindex`.
+- Tras la aprobación del contenido, retirar `noindex, nofollow` de `index.html`.

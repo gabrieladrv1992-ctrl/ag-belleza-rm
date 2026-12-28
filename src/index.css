@@ -210,7 +210,6 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .home-news a.group:hover { box-shadow: none; }
 .home-news a.group > div:first-child { border-radius: 0.75rem; }
 .home-news a.group > div:last-child { padding-inline: 0; }
-.review-notice { background: #E5E8E4; color: #50504A; font-size: 0.8rem; line-height: 1.7; padding: 1.2rem 1.5rem; text-align: center; }
 
 @media (max-width: 1279px) {
   .site-header-inner { padding-block: 1rem; }
