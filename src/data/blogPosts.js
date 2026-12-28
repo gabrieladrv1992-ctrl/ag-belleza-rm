@@ -1,6 +1,7 @@
 import Tendencias2027 from '@/components/blog/Tendencias2027'
 import flequillo from '@/assets/blog/flequillo-verano.webp'
 import Honorarios2027 from '@/components/blog/Honorarios2027'
+import portadaHonorarios from '@/assets/blog/honorarios-2027.webp'
 import { placeholderTile } from '@/lib/placeholder'
 
 const posts = [
@@ -26,6 +27,7 @@ const posts = [
   {
     id: 7,
     slug: 'boletas-de-honorarios-2027',
+    imagen: portadaHonorarios,
     titulo: 'Boletas de honorarios en 2027: ¿cuánto recibirás con la retención del 16 %?',
     resumen: 'Compara cuánto recibirás por servicio en 2026 y 2027 y cómo calcular el monto bruto para recibir $50.000 líquidos.',
     Contenido: Honorarios2027,
